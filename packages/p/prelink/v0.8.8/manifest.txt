@@ -1,17 +1,17 @@
 {
     ["windows-x64-vc-016d4eca850f4c46831153d6f93c5931"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/prelink_0/prelink-aa6988194f484f41a283d8f8c5dfea72-vc1451.7z",
-        sha256 = "b0a2d4e27a662b176afd6277f303543fc22a5424748c711d9c3ecc597d189583",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/prelink_0/prelink-aa6988194f484f41a283d8f8c5dfea72-vc1452.7z",
+        sha256 = "27981ad484130a23f7cfb1f3d2b6c63cb3e9e152210311d311c601938553c12f",
     },
     ["windows-x64-vc-99c1dcce4963401ab7480150b40057c0"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/prelink_0/prelink-aa6988194f484f41a283d8f8c5dfea72-vc1451.7z",
-        sha256 = "b0a2d4e27a662b176afd6277f303543fc22a5424748c711d9c3ecc597d189583",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/prelink_0/prelink-aa6988194f484f41a283d8f8c5dfea72-vc1452.7z",
+        sha256 = "27981ad484130a23f7cfb1f3d2b6c63cb3e9e152210311d311c601938553c12f",
     },
     ["windows-x64-vc-aa6988194f484f41a283d8f8c5dfea72"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/prelink_0/prelink-aa6988194f484f41a283d8f8c5dfea72-vc1451.7z",
-        sha256 = "b0a2d4e27a662b176afd6277f303543fc22a5424748c711d9c3ecc597d189583",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/prelink_0/prelink-aa6988194f484f41a283d8f8c5dfea72-vc1452.7z",
+        sha256 = "27981ad484130a23f7cfb1f3d2b6c63cb3e9e152210311d311c601938553c12f",
     },
 }

@@ -1,17 +1,17 @@
 {
     ["windows-x64-vc-0605db7b334a4133bdea05de941f5f33"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/demangler_0/demangler-57206051c21c41009d4a5306cebc56d2-vc1451.7z",
-        sha256 = "a1a49553dd563e63a0a5c6a91b27f0f48e5d1603b6aa0ca5d6ef49c982b13395",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/demangler_0/demangler-57206051c21c41009d4a5306cebc56d2-vc1452.7z",
+        sha256 = "8f67c3b41eaf2a90287112d91dc45d8640a33043711f9790eb9e9f164be38a44",
     },
     ["windows-x64-vc-57206051c21c41009d4a5306cebc56d2"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/demangler_0/demangler-57206051c21c41009d4a5306cebc56d2-vc1451.7z",
-        sha256 = "a1a49553dd563e63a0a5c6a91b27f0f48e5d1603b6aa0ca5d6ef49c982b13395",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/demangler_0/demangler-57206051c21c41009d4a5306cebc56d2-vc1452.7z",
+        sha256 = "8f67c3b41eaf2a90287112d91dc45d8640a33043711f9790eb9e9f164be38a44",
     },
     ["windows-x64-vc-7f9e4d586bbc41e1921315e1c4dbb684"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/demangler_0/demangler-57206051c21c41009d4a5306cebc56d2-vc1451.7z",
-        sha256 = "a1a49553dd563e63a0a5c6a91b27f0f48e5d1603b6aa0ca5d6ef49c982b13395",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/demangler_0/demangler-57206051c21c41009d4a5306cebc56d2-vc1452.7z",
+        sha256 = "8f67c3b41eaf2a90287112d91dc45d8640a33043711f9790eb9e9f164be38a44",
     },
 }

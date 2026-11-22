@@ -1,17 +1,17 @@
 {
     ["windows-x64-vc-2532d000dc9d47cbb618c80ba0e6d806"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/leveldb_0/leveldb-2532d000dc9d47cbb618c80ba0e6d806-vc1451.7z",
-        sha256 = "9d89c3d96d72b2ea8d29f44ba21b5cdf34c91e295ccb14f8bf8bf1c335a06513",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/leveldb_0/leveldb-2532d000dc9d47cbb618c80ba0e6d806-vc1452.7z",
+        sha256 = "f8c09cccb6d6e942fbd916300d2a69357f501267211067feaf19e89316b641c9",
     },
     ["windows-x64-vc-47e59e56afbe44f79ec7388e60e8ab6e"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/leveldb_0/leveldb-2532d000dc9d47cbb618c80ba0e6d806-vc1451.7z",
-        sha256 = "9d89c3d96d72b2ea8d29f44ba21b5cdf34c91e295ccb14f8bf8bf1c335a06513",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/leveldb_0/leveldb-2532d000dc9d47cbb618c80ba0e6d806-vc1452.7z",
+        sha256 = "f8c09cccb6d6e942fbd916300d2a69357f501267211067feaf19e89316b641c9",
     },
     ["windows-x64-vc-562d97fa461941deaa4ae4ca06492415"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/leveldb_0/leveldb-2532d000dc9d47cbb618c80ba0e6d806-vc1451.7z",
-        sha256 = "9d89c3d96d72b2ea8d29f44ba21b5cdf34c91e295ccb14f8bf8bf1c335a06513",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/leveldb_0/leveldb-2532d000dc9d47cbb618c80ba0e6d806-vc1452.7z",
+        sha256 = "f8c09cccb6d6e942fbd916300d2a69357f501267211067feaf19e89316b641c9",
     },
 }

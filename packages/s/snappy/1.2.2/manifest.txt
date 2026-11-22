@@ -1,17 +1,17 @@
 {
     ["windows-x64-vc-a5be866e5c894f39b8cc9d37aa1f5774"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/snappy_0/snappy-b3244272357b4994abb43dc0aa939d28-vc1451.7z",
-        sha256 = "d8d768ac25ffacd1f01c37b2ec8c7bc7ef810470dbd0990b0f9cccff8ff06ce1",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/snappy_0/snappy-b3244272357b4994abb43dc0aa939d28-vc1452.7z",
+        sha256 = "c66f1442785b6baf52c7ef5decbc47e23467123baf5e0fb2396fbcbc901caae8",
     },
     ["windows-x64-vc-b3244272357b4994abb43dc0aa939d28"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/snappy_0/snappy-b3244272357b4994abb43dc0aa939d28-vc1451.7z",
-        sha256 = "d8d768ac25ffacd1f01c37b2ec8c7bc7ef810470dbd0990b0f9cccff8ff06ce1",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/snappy_0/snappy-b3244272357b4994abb43dc0aa939d28-vc1452.7z",
+        sha256 = "c66f1442785b6baf52c7ef5decbc47e23467123baf5e0fb2396fbcbc901caae8",
     },
     ["windows-x64-vc-bdeb174513c34de5a36994eac93f7031"] = {
-        toolset = "14.51.36231",
-        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/snappy_0/snappy-b3244272357b4994abb43dc0aa939d28-vc1451.7z",
-        sha256 = "d8d768ac25ffacd1f01c37b2ec8c7bc7ef810470dbd0990b0f9cccff8ff06ce1",
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/snappy_0/snappy-b3244272357b4994abb43dc0aa939d28-vc1452.7z",
+        sha256 = "c66f1442785b6baf52c7ef5decbc47e23467123baf5e0fb2396fbcbc901caae8",
     },
 }
