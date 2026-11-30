@@ -1,0 +1,32 @@
+{
+    ["windows-x64-vc-130a1cee7f8d4b6bbbe4706c6f13a68b"] = {
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/levilamina_0/levilamina-130a1cee7f8d4b6bbbe4706c6f13a68b-vc1452.7z",
+        sha256 = "4a9c561f7cc2efce735ae0917cde2d48f6849e8178541463bbb1871b24f97617",
+    },
+    ["windows-x64-vc-20deb7c12450476bb0ef31daf681eb25"] = {
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/levilamina_0/levilamina-a00c2185f02f426d816862fa496f43d3-vc1452.7z",
+        sha256 = "fab298af990384f4466ae3f2f0b859d750a6d9453ef9aca4826469d17ed9cab2",
+    },
+    ["windows-x64-vc-22191e6c398c40bf9fb5e61ddf8b158f"] = {
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/levilamina_0/levilamina-130a1cee7f8d4b6bbbe4706c6f13a68b-vc1452.7z",
+        sha256 = "4a9c561f7cc2efce735ae0917cde2d48f6849e8178541463bbb1871b24f97617",
+    },
+    ["windows-x64-vc-22f88502fec54e3fa48a6f2322bf16a7"] = {
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/levilamina_0/levilamina-130a1cee7f8d4b6bbbe4706c6f13a68b-vc1452.7z",
+        sha256 = "4a9c561f7cc2efce735ae0917cde2d48f6849e8178541463bbb1871b24f97617",
+    },
+    ["windows-x64-vc-2a6fb2e50e2843f693813414d341e671"] = {
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/levilamina_0/levilamina-a00c2185f02f426d816862fa496f43d3-vc1452.7z",
+        sha256 = "fab298af990384f4466ae3f2f0b859d750a6d9453ef9aca4826469d17ed9cab2",
+    },
+    ["windows-x64-vc-a00c2185f02f426d816862fa496f43d3"] = {
+        toolset = "14.52.37025",
+        urls = "https://github.com/MiracleForest/iBuildCache/releases/download/levilamina_0/levilamina-a00c2185f02f426d816862fa496f43d3-vc1452.7z",
+        sha256 = "fab298af990384f4466ae3f2f0b859d750a6d9453ef9aca4826469d17ed9cab2",
+    },
+}
